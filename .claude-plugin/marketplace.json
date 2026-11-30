@@ -1,15 +1,14 @@
 {
-  "name": "prismantis",
+  "name": "samhvw8-prismantis",
   "owner": {
-    "name": "Nahum Litvin",
-    "url": "https://github.com/NahumLitvin"
+    "name": "samhvw8",
+    "url": "https://github.com/samhvw8"
   },
   "plugins": [
     {
       "name": "prismantis",
       "description": "Colorful, themeable rendering for Claude Code replies: tables, headings, code, numbers, paths and links.",
-      "source": { "source": "archive", "url": "https://github.com/NahumLitvin/prismantis/releases/download/v0.52.1/prismantis-plugin.zip", "sha256": "b06103a0b1522dffb4020071867ae17d4a48676cfe07d510520a018c5a9f81af" },
-      "version": "0.52.1",
+      "source": "./plugin",
       "category": "appearance",
       "tags": [
         "mod",
@@ -20,5 +19,5 @@
       ]
     }
   ],
-  "description": "Prismantis: colorful, themeable rendering for Claude Code replies."
+  "description": "Prismantis local build: upstream main plus the patches in scripts/local-patches."
 }
