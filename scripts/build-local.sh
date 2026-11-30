@@ -11,7 +11,7 @@ git rebase -q origin/main || { git rebase --abort; echo "build-local: fork-insta
 patches=()
 while read -r branch pr; do
   [ -z "$branch" ] || [ "${branch:0:1}" = "#" ] && continue
-  if [ -n "${pr:-}" ] && [ "$(gh pr view "$pr" -R NahumLitvin/prismantis --json state -q .state)" = "MERGED" ]; then
+  if [ -n "${pr:-}" ] && [ "$(gh pr view "$pr" -R NahumLitvin/prismantis --json state -q .state 2>/dev/null)" = "MERGED" ]; then
     echo "build-local: skip $branch, PR #$pr is merged; delete its line in scripts/local-patches"
     continue
   fi
