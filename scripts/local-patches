@@ -1,5 +1,4 @@
 # One patch branch per line: <branch> [<upstream PR number>]
 # build-local.sh skips a patch whose PR is merged. Delete its line then.
-fix/label-widened-column-edges 643
 fix/word-diff-long-lines
 feat/diff-output-word-marks
