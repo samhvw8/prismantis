@@ -7,7 +7,7 @@ start=$(git branch --show-current)
 trap 'git switch -q "$start" 2>/dev/null || true' EXIT
 git fetch -q origin
 git switch -q fork-install
-git rebase -q origin/main || { git rebase --abort; echo "build-local: fork-install conflicts with origin/main; fix it by hand" >&2; exit 1; }
+git rebase -q -X theirs origin/main || { git rebase --abort; echo "build-local: fork-install conflicts with origin/main; fix it by hand" >&2; exit 1; }
 patches=()
 while read -r branch pr; do
   [ -z "$branch" ] || [ "${branch:0:1}" = "#" ] && continue
